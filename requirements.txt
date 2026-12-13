@@ -1,0 +1,4 @@
+numpy>=1.24
+Pillow>=10
+torch>=2.5
+pytorch-msssim==1.0.0

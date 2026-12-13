@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+data/
+runs/
+*.npz
+*.pt
+*.pth
+*.zip
+*.tgz
+*.tar
